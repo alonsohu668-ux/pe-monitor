@@ -639,12 +639,16 @@
     {
       "date": "2026-12-01",
       "value": 20.02
+    },
+    {
+      "date": "2026-12-02",
+      "value": 19.72
     }
   ],
   "max_c": 22.9,
   "last_signal": "d",
-  "last_signal_date": "2026-11-27",
-  "consecutive_days": 12,
+  "last_signal_date": "2026-12-02",
+  "consecutive_days": 13,
   "held_signal": null,
   "held_until": null,
   "fired": {
