@@ -667,6 +667,10 @@
     {
       "date": "2026-12-11",
       "value": 20.5
+    },
+    {
+      "date": "2026-12-14",
+      "value": 21.72
     }
   ],
   "max_c": 22.9,
@@ -675,7 +679,5 @@
   "consecutive_days": 17,
   "held_signal": null,
   "held_until": null,
-  "fired": {
-    "q": "2026-09-11"
-  }
+  "fired": {}
 }
